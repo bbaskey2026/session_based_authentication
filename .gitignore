@@ -1,6 +1,3 @@
-# Environment files (CRITICAL: Never commit real credentials or secrets)
-.env*
-
 # Dependencies
 node_modules/
 package-lock.json
